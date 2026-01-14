@@ -1,0 +1,273 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Denzel Onyango | Personal Brand</title>
+
+<style>
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:'Segoe UI', sans-serif;
+}
+
+body{
+    background:#020617;
+    color:#e5e7eb;
+    scroll-behavior:smooth;
+}
+
+/* NAVIGATION */
+nav{
+    position:sticky;
+    top:0;
+    background:rgba(2,6,23,0.9);
+    display:flex;
+    justify-content:center;
+    gap:30px;
+    padding:15px;
+    backdrop-filter:blur(12px);
+    z-index:1000;
+    border-bottom:1px solid rgba(34,211,238,0.3);
+}
+
+nav a{
+    color:#38bdf8;
+    text-decoration:none;
+    font-weight:700;
+    transition:0.3s;
+}
+
+nav a:hover{
+    color:#22d3ee;
+}
+
+/* HERO SECTION */
+header{
+    min-height:100vh;
+    background:
+      linear-gradient(rgba(2,6,23,0.85), rgba(2,6,23,0.9)),
+      url("https://images.unsplash.com/photo-1503376780353-7e6692767b70");
+    background-size:cover;
+    background-position:center;
+    display:flex;
+    align-items:center;
+    justify-content:center;
+    padding:40px;
+}
+
+.hero{
+    display:flex;
+    flex-wrap:wrap;
+    gap:50px;
+    align-items:center;
+    max-width:1100px;
+}
+
+.hero img{
+    width:260px;
+    height:260px;
+    border-radius:50%;
+    object-fit:cover;
+    border:5px solid #22d3ee;
+    animation:glow 3s infinite alternate;
+}
+
+@keyframes glow{
+    from{ box-shadow:0 0 15px #22d3ee; }
+    to{ box-shadow:0 0 45px #38bdf8; }
+}
+
+.hero-text h1{
+    font-size:3.2em;
+    background:linear-gradient(90deg,#38bdf8,#22d3ee,#a855f7);
+    -webkit-background-clip:text;
+    -webkit-text-fill-color:transparent;
+}
+
+.hero-text p{
+    margin-top:15px;
+    max-width:520px;
+    font-size:1.15em;
+    line-height:1.7;
+    color:#d1d5db;
+}
+
+/* SECTIONS */
+section{
+    padding:90px 20px;
+    max-width:1050px;
+    margin:auto;
+}
+
+section h2{
+    font-size:2.3em;
+    margin-bottom:25px;
+    color:#38bdf8;
+}
+
+/* CARDS */
+.card{
+    background:linear-gradient(145deg,#020617,#0f172a);
+    padding:30px;
+    border-radius:18px;
+    box-shadow:0 0 35px rgba(34,211,238,0.15);
+    animation:fadeUp 1s ease;
+}
+
+@keyframes fadeUp{
+    from{ opacity:0; transform:translateY(40px); }
+    to{ opacity:1; transform:translateY(0); }
+}
+
+/* IMAGE GALLERY */
+.gallery{
+    display:flex;
+    gap:25px;
+    flex-wrap:wrap;
+    margin-top:25px;
+}
+
+.gallery img{
+    width:300px;
+    border-radius:18px;
+    transition:0.4s;
+}
+
+.gallery img:hover{
+    transform:scale(1.07);
+    box-shadow:0 0 35px #22d3ee;
+}
+
+/* INTEREST LIST */
+.list p{
+    font-size:1.1em;
+    margin-bottom:8px;
+}
+
+/* CONTACT */
+.contact a{
+    color:#22d3ee;
+    text-decoration:none;
+    font-weight:700;
+}
+
+.contact a:hover{
+    text-decoration:underline;
+}
+
+/* FOOTER */
+footer{
+    background:#020617;
+    text-align:center;
+    padding:35px;
+    color:#9ca3af;
+    border-top:1px solid rgba(34,211,238,0.3);
+}
+</style>
+</head>
+
+<body>
+
+<nav>
+    <a href="#home">Home</a>
+    <a href="#about">About</a>
+    <a href="#leadership">Leadership</a>
+    <a href="#interests">Interests</a>
+    <a href="#goals">Goals</a>
+    <a href="#contact">Contact</a>
+</nav>
+
+<header id="home">
+    <div class="hero">
+        <img src="profile.jpg" alt="Denzel Onyango">
+        <div class="hero-text">
+            <h1>Denzel Onyango</h1>
+            <p>
+                An 18-year-old ambitious creative from Kisumu County — gamer,
+                music lover, future leader, and a young man driven by discipline,
+                ethics, and a vision for greatness.
+            </p>
+        </div>
+    </div>
+</header>
+
+<section id="about">
+    <h2>About Me</h2>
+    <div class="card">
+        <p>
+            I was born on <strong>9th January 2008</strong> and raised in Kisumu County.
+            I attended Victory Preparatory School (2011–2013) and later Xaverian Primary
+            School from 2014 to 2022.
+        </p>
+        <p style="margin-top:12px;">
+            After KCPE, I joined Mbita High School where I completed my four-year secondary
+            education. I am currently awaiting university admission after performing well
+            in my KCSE examinations.
+        </p>
+
+        <div class="gallery">
+            <img src="life.jpg" alt="Denzel Onyango lifestyle">
+        </div>
+    </div>
+</section>
+
+<section id="leadership">
+    <h2>Leadership & Experience</h2>
+    <div class="card">
+        <p>
+            I once served as the <strong>Entertainment and Events Director</strong> of
+            <strong>Mbita High School</strong> during the <strong>2024/2025</strong> period.
+        </p>
+        <p style="margin-top:10px;">
+            In this role, I helped organize school events, promote creativity, and bring
+            students together through entertainment, teamwork, and leadership.
+        </p>
+    </div>
+</section>
+
+<section id="interests">
+    <h2>Interests</h2>
+    <div class="card list">
+        <p>🎨 Drawing and creative art</p>
+        <p>🎧 Listening to slow, cool RnB music</p>
+        <p>🎮 Gaming</p>
+        <p>⚽ Football</p>
+    </div>
+</section>
+
+<section id="goals">
+    <h2>Values & Goals</h2>
+    <div class="card">
+        <p>
+            <strong>Values:</strong> Ethical behavior, discipline, respect, and good conduct.
+        </p>
+        <p style="margin-top:12px;">
+            <strong>Goals:</strong> To be great in life and become a respectable individual,
+            recognized not only within my community but on a wider scale.
+        </p>
+    </div>
+</section>
+
+<section id="contact">
+    <h2>Contact</h2>
+    <div class="card contact">
+        <p>Email: <a href="mailto:mconyi560@gmail.com">mconyi560@gmail.com</a></p>
+        <p>
+            Instagram:
+            <a href="https://instagram.com/mc_le.zned" target="_blank">
+                @mc_le.zned
+            </a>
+        </p>
+        <p>Phone: 0781469402</p>
+    </div>
+</section>
+
+<footer>
+    © 2026 Denzel Onyango | Elite Dark-Neon Personal Brand
+</footer>
+
+</body>
+</html>
